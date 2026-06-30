@@ -82,3 +82,5 @@ curl http://localhost:3000/logs
 | GET    | `/logs`           | View all logged webhooks  |
 
 
+
+<sub><sup>Originally developed and tested locally during learning. Later organized and pushed to GitHub for portfolio visibility.</sup></sub>
